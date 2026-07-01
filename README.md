@@ -46,15 +46,6 @@ Hoje estou em transição de carreira, buscando minha oportunidade como **Desenv
 
 ---
 
-### 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=murilobiscaro&show_icons=true&theme=default" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=murilobiscaro" height="165" />
-</p>
-
----
-
 ### 🤝 Vamos conversar?
 
 Estou aberto a oportunidades, conexões e trocas sobre tecnologia. Me chama no [LinkedIn](https://www.linkedin.com/in/murilo-biscaro/) ou por e-mail!
